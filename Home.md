@@ -10,4 +10,4 @@ Welcome to the earthquake-design-ws wiki!
 
 ## Running the Data Loader
 
-# node src/lib/db/load_data.js 
+* node src/lib/db/load_data.js 
