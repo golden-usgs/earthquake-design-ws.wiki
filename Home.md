@@ -1,6 +1,6 @@
 Welcome to the earthquake-design-ws wiki!
 
-# POSTGRES
+# POSTGRESQL
 
 ## Connect using:
 
