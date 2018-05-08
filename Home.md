@@ -2,6 +2,10 @@ Welcome to the earthquake-design-ws wiki!
 
 # Database
 
+## Running Container
+
+docker run --name postgres-postgis -p 5432:5432 -e POSTGRES_USER=user -e POSTGRES_PASSWORD=passwd -e POSTGRES_DB=db -v /path/to/AASHTO_2009/data:/var/lib/postgres -d mdillon/postgis
+
 ## Connect using:
 
 * Username: postgres (unless -e POSTGRES_USER)
