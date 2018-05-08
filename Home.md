@@ -4,7 +4,7 @@ Welcome to the earthquake-design-ws wiki!
 
 ## Running Container
 
-docker run --name postgres-postgis -p 5432:5432 -v /path/to/psql-data:/var/lib/postgresql/data -d mdillon/postgis
+docker run --name postgres-postgis -p 5432:5432 -e POSTGRES_USER=usdesign -e POSTGRES_PASSWORD=usdesign -e POSTGRES_DB=usdesign -v /path/to/psql-data:/var/lib/postgresql/data -d mdillon/postgis
 
 ## Connect using:
 
